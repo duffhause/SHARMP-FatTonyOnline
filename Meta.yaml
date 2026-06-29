@@ -1,0 +1,9 @@
+internalName: "FTSIYMP"
+title: "Fat Tony SHAR MP Server Companion"
+description: "A companion mod for the SHAR MP Server."
+version: "1.1.0"
+authors:
+  - name: "Stoner Team"
+    website: "https://donutteam.com/@stonerteam"
+
+entryPoint: "Main.lua"
